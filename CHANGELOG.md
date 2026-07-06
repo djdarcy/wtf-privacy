@@ -1,0 +1,26 @@
+# Changelog
+
+All notable changes to wtf-privacy are documented here.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [PEP 440](https://peps.python.org/pep-0440/) versioning.
+
+## [Unreleased]
+
+## [0.1.0-alpha] - 2026-07-06
+
+### Added
+
+- Initial pre-alpha prototype: `wtfp` CLI built on `dazzlecmd-lib`'s `AggregatorEngine`.
+- `wtfp status` -- Python-runtime tool reporting DiagTrack service start mode and the `AllowTelemetry` policy value (read-only, via `winreg`).
+- `wtfp query` -- PowerShell-runtime tool reporting telemetry-adjacent service, firewall-rule, and DNS-cache state (read-only).
+- Core kit (`kits/core.kit.json`) and `.wtfp.json` tool manifests.
+- Automated test suite (13 tests) covering polyglot dispatch, JSON output, error paths, and read-only idempotency.
+- Human test checklist (`tests/checklists/v0.1.0-alpha__Feature__polyglot-dispatch-prototype.md`).
+
+### Notes
+
+- This release is a **feasibility prototype** proving the polyglot (Python + PowerShell) dispatch architecture. Both tools are read-only; blocking/hardening layers are on the roadmap (Issue #1).
+
+[Unreleased]: https://github.com/djdarcy/wtf-privacy/compare/v0.1.0-alpha...HEAD
+[0.1.0-alpha]: https://github.com/djdarcy/wtf-privacy/releases/tag/v0.1.0-alpha

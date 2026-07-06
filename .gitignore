@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# wtf-privacy local config
+mode_local.json
+
+# Test artifacts
+test_runs/
+tests/one-offs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Private (nested repo, never tracked by parent)
+private/

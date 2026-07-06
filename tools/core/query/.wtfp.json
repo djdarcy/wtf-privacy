@@ -1,0 +1,19 @@
+{
+    "name": "query",
+    "namespace": "core",
+    "version": "0.1.0",
+    "description": "Report telemetry-adjacent service, firewall, and DNS-cache state (read-only, no changes made).",
+    "category": "basic",
+    "author": "djdarcy",
+    "platforms": ["windows"],
+    "runtime": {
+        "type": "shell",
+        "shell": "powershell",
+        "script_path": "query.ps1"
+    },
+    "diagnostics": {
+        "event_logs": [],
+        "required_privileges": ["user"]
+    },
+    "notes": "P1/P2 layer prototype -- read-only Get-Service/Get-NetFirewallRule/Get-DnsClientCache query, no rule changes. Proves the PowerShell (shell) runtime dispatch path for wtf-privacy."
+}

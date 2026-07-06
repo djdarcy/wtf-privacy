@@ -1,0 +1,19 @@
+{
+    "name": "status",
+    "namespace": "core",
+    "version": "0.1.0",
+    "description": "Report DiagTrack telemetry service state and the AllowTelemetry policy (read-only, no changes made).",
+    "category": "basic",
+    "author": "djdarcy",
+    "platforms": ["windows"],
+    "runtime": {
+        "type": "python",
+        "entry_point": "main",
+        "script_path": "status.py"
+    },
+    "diagnostics": {
+        "event_logs": [],
+        "required_privileges": ["user"]
+    },
+    "notes": "P0 layer prototype -- read-only registry query, no service/registry mutation. Proves the Python runtime dispatch path for wtf-privacy."
+}

@@ -1,0 +1,14 @@
+{
+    "name": "core",
+    "version": "0.1.0",
+    "description": "Prototype tools for wtf-privacy -- read-only telemetry/state reporting (P0-level).",
+    "author": "djdarcy",
+    "always_active": true,
+    "tools_dir": "tools",
+    "manifest": ".wtfp.json",
+    "tools": [
+        "core:status",
+        "core:query"
+    ],
+    "notes": "Prototype kit for the dazzlecmd-lib feasibility spike. Both tools are read-only and make no system changes -- they report DiagTrack/telemetry-related state via Python (registry) and PowerShell (service/firewall/DNS), one per runtime, to exercise the polyglot dispatch path before any apply/undo logic is built."
+}

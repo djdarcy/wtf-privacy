@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wtf-privacy"
+dynamic = ["version"]
+description = "Give Windows users control over what their box tells the world -- telemetry, updates, and beyond. Kit-based dispatch built on dazzlecmd-lib."
+readme = "README.md"
+license = {text = "AGPL-3.0-or-later"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Dustin Darcy", email = "djdarcy@users.noreply.github.com"},
+]
+keywords = [
+    "windows",
+    "privacy",
+    "telemetry",
+    "firewall",
+    "diagnostic",
+    "sysadmin",
+]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+
+dependencies = [
+    "dazzlecmd-lib>=0.8.0,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/djdarcy/wtf-privacy"
+Repository = "https://github.com/djdarcy/wtf-privacy"
+Issues = "https://github.com/djdarcy/wtf-privacy/issues"
+
+[project.scripts]
+wtfp = "wtf_privacy.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "wtf_privacy._version.PIP_VERSION"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["wtf_privacy", "wtf_privacy.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_functions = "test_*"
+python_classes = "Test*"
+
+[tool.repokit-common]
+version-source = "src/wtf_privacy/_version.py"
+changelog = "CHANGELOG.md"
+repo-url = "https://github.com/djdarcy/wtf-privacy"
+tag-prefix = "v"
