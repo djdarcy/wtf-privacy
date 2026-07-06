@@ -6,11 +6,11 @@
 
 > **Your Windows box should be your own -- know and control what it tells the world.**
 
-A CLI (growing toward a GUI) that gives Windows users visibility and control over the telemetry their machine emits -- from Windows itself and from third-party software -- plus control over *when* the OS does things like apply updates. The pivot from the `wtf-*` family's **diagnosis** tools ("why did my PC do that?") to **agency** ("stop my PC doing that").
+A CLI (maybe growing toward a GUI) that gives Windows users visibility and control over the telemetry their machine emits -- from Windows itself and from third-party software -- plus control over *when* the OS does things like apply updates. The pivot from the `wtf-*` family's **diagnosis** tools ("why did my PC do that?") to **agency** ("stop my PC doing that").
 
 > **Status: pre-alpha prototype.** Today this ships two **read-only** reporting tools that prove the architecture. The blocking/hardening layers are on the roadmap below. See [What this does and does NOT protect against](#what-this-does-and-does-not-protect-against) before you rely on it for anything.
 
-Built on the [dazzlecmd-lib](https://github.com/DazzleLib/dazzlecmd-lib) `AggregatorEngine` -- the same manifest/kit/dispatch pattern as [wtf-windows](https://github.com/djdarcy/wtf-windows) and [amdead](https://github.com/djdarcy/AMDead) -- which lets each tool be written in whatever language fits (Python for logic, PowerShell for Windows queries, and native code later) while presenting one CLI.
+Built on the [dazzlecmd-lib](https://github.com/DazzleLib/dazzlecmd-lib) `AggregatorEngine` -- the same manifest/kit/dispatch pattern as [wtf-windows](https://github.com/djdarcy/wtf-windows) -- which lets each tool be written in whatever language fits (Python for logic, PowerShell for Windows queries, and native code later) while presenting one CLI.
 
 ## Why wtf-privacy?
 

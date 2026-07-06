@@ -1,6 +1,6 @@
 """wtf-privacy CLI entry point.
 
-Built on dazzlecmd-lib's AggregatorEngine, same pattern as AMDead and
+Built on dazzlecmd-lib's AggregatorEngine, same pattern as
 wtf-windows. Tools are dispatched from `kits/core.kit.json` ->
 `tools/core/<tool>/.wtfp.json` -> the runtime declared in each manifest
 (python or powershell). AggregatorEngine + RunnerRegistry do the discovery

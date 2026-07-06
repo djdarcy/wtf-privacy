@@ -22,5 +22,5 @@ and this project adheres to [PEP 440](https://peps.python.org/pep-0440/) version
 
 - This release is a **feasibility prototype** proving the polyglot (Python + PowerShell) dispatch architecture. Both tools are read-only; blocking/hardening layers are on the roadmap (Issue #1).
 
-[Unreleased]: https://github.com/djdarcy/wtf-privacy/compare/v0.1.0-alpha...HEAD
-[0.1.0-alpha]: https://github.com/djdarcy/wtf-privacy/releases/tag/v0.1.0-alpha
+[Unreleased]: https://github.com/djdarcy/wtf-privacy/compare/v0.1.0a1...HEAD
+[0.1.0-alpha]: https://github.com/djdarcy/wtf-privacy/releases/tag/v0.1.0a1
