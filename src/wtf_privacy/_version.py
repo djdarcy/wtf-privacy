@@ -12,14 +12,14 @@ Example: 0.1.0-alpha_main_1-20260706-a1b2c3d4
 # Version components - edit these for version bumps
 MAJOR = 0
 MINOR = 1
-PATCH = 0
+PATCH = 1
 PHASE = "alpha"  # Per-MINOR feature set: "", "alpha", "beta", "rc1", etc.
 
 # Project-level phase (independent of version phase)
 PROJECT_PHASE = "prealpha"  # "prealpha", "alpha", "beta", "stable", or ""
 
 # Auto-updated by git hooks - do not edit manually
-__version__ = "0.1.0-alpha_main_5-20260706-a1ed3095"
+__version__ = "0.1.1-alpha_main_5-20260706-c13f6e9d"
 __app_name__ = "wtf-privacy"
 
 

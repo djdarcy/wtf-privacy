@@ -9,6 +9,7 @@ entry point being on PATH.
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 
@@ -32,7 +33,9 @@ def _run(*args, timeout=60):
 def test_version_runs():
     proc = _run("--version")
     assert proc.returncode == 0
-    assert "0.1.0" in proc.stdout
+    # Version-agnostic: don't hardcode the number (breaks on every bump).
+    assert "wtf-privacy" in proc.stdout
+    assert re.search(r"\d+\.\d+\.\d+", proc.stdout)
 
 
 def test_list_shows_both_tools():
@@ -58,6 +61,21 @@ def test_unknown_tool_errors():
     proc = _run("definitely-not-a-tool")
     assert proc.returncode != 0
     assert "invalid choice" in proc.stderr.lower() or "error" in proc.stderr.lower()
+
+
+def test_help_lists_tools_and_examples():
+    """Regression: `wtfp -h` must surface the tool names + examples so users
+    don't have to trigger an error to discover them (tester finding, v0.1.0).
+
+    The engine suppresses subcommands from the default help; the epilog
+    builder in cli.py restores discoverability. This test guards that fix.
+    """
+    proc = _run("-h")
+    assert proc.returncode == 0
+    out = proc.stdout
+    assert "available tools:" in out
+    assert "status" in out and "query" in out
+    assert "examples:" in out
 
 
 @WINDOWS_ONLY

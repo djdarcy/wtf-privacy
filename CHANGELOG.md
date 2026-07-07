@@ -7,6 +7,12 @@ and this project adheres to [PEP 440](https://peps.python.org/pep-0440/) version
 
 ## [Unreleased]
 
+## [0.1.1-alpha] - 2026-07-06
+
+### Added
+
+- `wtfp -h` now lists the available tools and example commands. Previously the help showed only `-h`/`--version`, so a user had to trigger an error to discover tool names. Implemented via an `epilog_builder` that reuses the lib's `build_list_entries`, so names/descriptions stay in sync with `wtfp list`.
+
 ## [0.1.0-alpha] - 2026-07-06
 
 ### Added
@@ -22,5 +28,5 @@ and this project adheres to [PEP 440](https://peps.python.org/pep-0440/) version
 
 - This release is a **feasibility prototype** proving the polyglot (Python + PowerShell) dispatch architecture. Both tools are read-only; blocking/hardening layers are on the roadmap (Issue #1).
 
-[Unreleased]: https://github.com/djdarcy/wtf-privacy/compare/v0.1.0a1...HEAD
+[Unreleased]: https://github.com/djdarcy/wtf-privacy/compare/v0.1.1a1...HEAD
 [0.1.0-alpha]: https://github.com/djdarcy/wtf-privacy/releases/tag/v0.1.0a1
