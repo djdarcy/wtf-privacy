@@ -38,6 +38,10 @@ wtfp status --json
 wtfp query
 wtfp query -Json
 
+# Show the device identity surface -- registry identifiers + emitted telemetry (read-only)
+wtfp verify
+wtfp verify --json
+
 # Tool metadata / version
 wtfp info status
 wtfp --version
@@ -56,8 +60,9 @@ powershell -File tools/core/query/query.ps1 -Json
 |------|---------|---------|-------------|------------|
 | status | `wtfp status` | Python (`winreg`) | DiagTrack service start mode + AllowTelemetry policy | User |
 | query | `wtfp query` | PowerShell | Telemetry-adjacent service / firewall / DNS-cache state | User |
+| verify | `wtfp verify` | Python (`sqlite3`) | Device identity surface: registry identifiers + emitted telemetry (from `EventTranscript.db`) | User (emitted telemetry needs Admin) |
 
-Both are **read-only** -- they report state and change nothing.
+All three are **read-only** -- they report state and change nothing.
 
 ## Roadmap (layered, verifiable-first)
 

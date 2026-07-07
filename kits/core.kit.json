@@ -8,7 +8,8 @@
     "manifest": ".wtfp.json",
     "tools": [
         "core:status",
-        "core:query"
+        "core:query",
+        "core:verify"
     ],
     "notes": "Prototype kit for the dazzlecmd-lib feasibility spike. Both tools are read-only and make no system changes -- they report DiagTrack/telemetry-related state via Python (registry) and PowerShell (service/firewall/DNS), one per runtime, to exercise the polyglot dispatch path before any apply/undo logic is built."
 }

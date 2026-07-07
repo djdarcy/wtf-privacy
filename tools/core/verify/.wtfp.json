@@ -1,0 +1,19 @@
+{
+    "name": "verify",
+    "namespace": "core",
+    "version": "0.1.0",
+    "description": "Show the device identity surface this machine carries and emits (registry identifiers + emitted telemetry, read-only).",
+    "category": "basic",
+    "author": "djdarcy",
+    "platforms": ["windows"],
+    "runtime": {
+        "type": "python",
+        "entry_point": "main",
+        "script_path": "verify.py"
+    },
+    "diagnostics": {
+        "event_logs": [],
+        "required_privileges": ["user"]
+    },
+    "notes": "Read-only oracle for rewrite-at-source (M1). The registry identity surface reads at user level; reading emitted telemetry from EventTranscript.db needs admin + 'View diagnostic data' enabled, and degrades gracefully when unavailable. Enabling EventTranscript is a mutation deferred to the backup/undo spine (see rule-schema DWP)."
+}
